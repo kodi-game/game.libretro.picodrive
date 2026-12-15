@@ -28,6 +28,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
+		<summary lang="ca_ES">Sega - MS/GG/MD/CD/32X (PicoDrive)</summary>
 		<summary lang="cs_CZ">Sega - MS/GG/MD/CD/32X (PicoDrive)</summary>
 		<summary lang="da_DK">Sega - MS/GG/MD/CD/32X (PicoDrive)</summary>
 		<summary lang="en_GB">Sega - MS/GG/MD/CD/32X (PicoDrive)</summary>
@@ -37,6 +38,7 @@
 		<summary lang="ru_RU">Sega — MS/GG/MD/CD/32X (PicoDrive)</summary>
 		<summary lang="sv_SE">Sega - MS/GG/MD/CD/32X (PicoDrive)</summary>
 		<summary lang="zh_CN">世嘉 - MS/GG/MD/CD/32X (PicoDrive)</summary>
+		<description lang="ca_ES">PicoDrive és un altre emulador de Sega Game Gear / Master System / Mega Drive / Mega CD / 32X molt optimitzat per a ARM.</description>
 		<description lang="cs_CZ">PicoDrive je další emulátor Sega Game Gear / Master System / Mega Drive / Mega CD / 32X silně optimalizovaný pro ARM.</description>
 		<description lang="da_DK">PicoDrive er endnu en Sega Game Gear / Master System / Mega Drive / Mega CD / 32X emulator stærkt optimeret til ARM.</description>
 		<description lang="de_DE">PicoDrive ist ein weiterer Emulator für Sega Game Gear / Master System / Mega Drive / Mega CD / 32X, der stark für ARM optimiert ist.</description>
@@ -47,6 +49,7 @@
 		<description lang="ru_RU">PicoDrive — это ещё один эмулятор Sega Game Gear / Master System / Mega Drive / Mega CD / 32X, сильно оптимизированный для ARM.</description>
 		<description lang="sv_SE">PicoDrive är ännu en Sega Game Gear / Master System / Mega Drive / Mega CD / 32X-emulator som är kraftigt optimerad för ARM.</description>
 		<description lang="zh_CN">PicoDrive 是另一款针对 ARM 进行了大量优化的 Sega Game Gear / Master System / Mega Drive / Mega CD / 32X 模拟器。</description>
+		<disclaimer lang="ca_ES">Autors: Dave (també conegut com a fdave, autor de FinalBurn) i notaz</disclaimer>
 		<disclaimer lang="cs_CZ">Autoři: Dave (alias fdave, autor FinalBurn) a notaz</disclaimer>
 		<disclaimer lang="da_DK">Forfattere: Dave (aka fdave, FinalBurn forfatter) og notaz</disclaimer>
 		<disclaimer lang="de_DE">Autoren: Dave (alias fdave, FinalBurn-Autor) und notaz</disclaimer>
