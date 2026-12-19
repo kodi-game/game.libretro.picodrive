@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.picodrive\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-18 18:03+0000\n"
+"PO-Revision-Date: 2026-12-19 09:59+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-picodrive/es_es/>\n"
 "Language: es_es\n"
@@ -115,15 +115,15 @@ msgstr "Indica de qué región es el sistema. 'PAL'/'Europa' es 50hz y 'NTSC'/'E
 
 msgctxt "#30026"
 msgid "Choose which type of hardware (SMS or Game Gear) the core should emulate when running Master System content."
-msgstr "Elige qué tipo de hardware (SMS o Game Gear) debe emular el núcleo al ejecutar contenido de Master System."
+msgstr "Permite elegir qué tipo de hardware (SMS o Game Gear) debe emular el núcleo al ejecutar contenido de Master System."
 
 msgctxt "#30027"
 msgid "Choose which ROM mapper the core should apply. 'Auto' will work for a wide range of content, but in some cases automatic detection fails."
-msgstr "Elige qué mapeador de ROM debe aplicar el núcleo. 'Automático' funciona con una amplia variedad de contenido, pero en algunos casos la detección automática falla."
+msgstr "Permite elegir qué mapeador de ROM debe aplicar el núcleo. 'Automático' funciona con una amplia variedad de contenido, pero en algunos casos la detección automática falla."
 
 msgctxt "#30028"
 msgid "Choose which colour palette should be used when an SMS game runs in one of the SG-1000 graphics modes."
-msgstr "Elige qué paleta de colores se usa cuando un juego de SMS se ejecuta en uno de los modos gráficos de SG-1000."
+msgstr "Permite elegir qué paleta de colores se usa cuando un juego de SMS se ejecuta en uno de los modos gráficos de SG-1000."
 
 msgctxt "#30029"
 msgid "Emulate a Sega CD RAM cart, used for save game data. WARNING: When enabled, internal save data (BRAM) will be discarded."
@@ -139,7 +139,7 @@ msgstr "Configura la relación de aspecto / el filtro LCD / el renderizador de v
 
 msgctxt "#30032"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core Provided' in the Video settings."
-msgstr "Elige la relación de aspecto preferida del contenido. Solo se aplica cuando la relación de aspecto de RetroArch está configurada como 'Proporcionada por el Núcleo' en los ajustes de Vídeo."
+msgstr "Permite elegir la relación de aspecto preferida del contenido. Solo se aplica cuando la relación de aspecto de RetroArch está configurada como 'Proporcionada por el Núcleo' en los ajustes de Vídeo."
 
 msgctxt "#30033"
 msgid "4:3"
@@ -235,7 +235,7 @@ msgstr "Configura los dispositivos de entrada."
 
 msgctxt "#30056"
 msgid "Choose which type of controller is plugged into slot 1. Note that a multiplayer adaptor uses both slots."
-msgstr "Elige qué tipo de mando está conectado en la ranura 1. Hay que tener en cuenta que un adaptador multijugador usa ambas ranuras."
+msgstr "Permite elegir qué tipo de mando está conectado en la ranura 1. Hay que tener en cuenta que un adaptador multijugador usa ambas ranuras."
 
 msgctxt "#30057"
 msgid "3 Button Pad"
@@ -255,7 +255,7 @@ msgstr "EA 4way Play Adaptor"
 
 msgctxt "#30061"
 msgid "Choose which type of controller is plugged into slot 2. This setting is ignored when a multiplayer adaptor is plugged into slot 1."
-msgstr "Elige qué tipo de mando está conectado en la ranura 2. Este ajuste se ignora cuando hay un adaptador multijugador conectado en la ranura 1."
+msgstr "Permite elegir qué tipo de mando está conectado en la ranura 2. Este ajuste se ignora cuando hay un adaptador multijugador conectado en la ranura 1."
 
 msgctxt "#30062"
 msgid "Performance"
